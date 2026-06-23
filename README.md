@@ -1,1 +1,1 @@
-# maitam
+# manitam
